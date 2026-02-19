@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us - Urbansole</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+        .nav-item {
+            position: relative;
+        }
+        .dropdown-menu {
+            display: none;
+            position: absolute;
+            top: 100%;
+            left: 0;
+            margin-top: 0.5rem;
+            background: white;
+            box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+            border-radius: 0.375rem;
+            padding: 0.75rem 0;
+            min-width: 200px;
+            z-index: 50;
+            border: 1px solid #e5e7eb;
+        }
+        .nav-item:hover .dropdown-menu {
+            display: block;
+        }
+    </style>
+</head>
+<body class="bg-white">
+    <!-- Top Banner -->
+    <div class="bg-black text-white text-center py-2 text-sm">
+        <p>Free Shipping on All Prepaid Orders!</p>
+    </div>
+
+    <!-- Header -->
+    <header class="sticky top-0 z-50 bg-white shadow-md">
+        <div class="border-b border-gray-200">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="flex justify-between items-center py-3">
+                    <div class="flex items-center space-x-4">
+                        <span class="text-sm">PKR</span>
+                    </div>
+                    <div class="flex items-center space-x-6">
+                        <a href="track-order.html" class="text-sm hover:text-gray-600">Track Order</a>
+                        <a href="contact.html" class="text-sm hover:text-gray-600">Store Locator</a>
+                        <a href="login.html" class="text-sm hover:text-gray-600">Sign in</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between py-4">
+                <div class="flex-1"></div>
+                <div class="flex-1 flex justify-center">
+                    <a href="index.html" class="text-3xl font-bold">Urbansole</a>
+                </div>
+                <div class="flex items-center space-x-4 flex-1 justify-end">
+                    <a href="cart.html" class="text-sm hover:text-gray-600">Cart <span class="bg-black text-white px-2 py-1 rounded">0</span></a>
+                </div>
+            </div>
+            <!-- Navigation Menu Below Logo -->
+            <div class="flex justify-center pb-4 relative">
+                <nav class="hidden md:flex space-x-6">
+                    <div class="nav-item relative">
+                        <a href="men-shoes.html" class="text-sm font-medium hover:text-gray-600">Men</a>
+                        <div class="dropdown-menu">
+                            <a href="men-shoes.html?category=sports" class="block px-4 py-2 text-sm hover:bg-gray-100">Sports Shoes</a>
+                            <a href="men-shoes.html?category=formal" class="block px-4 py-2 text-sm hover:bg-gray-100">Formal Shoes</a>
+                            <a href="men-shoes.html?category=casual" class="block px-4 py-2 text-sm hover:bg-gray-100">Casual Shoes</a>
+                            <a href="men-shoes.html?category=sneakers" class="block px-4 py-2 text-sm hover:bg-gray-100">Sneakers</a>
+                            <a href="men-shoes.html?category=boots" class="block px-4 py-2 text-sm hover:bg-gray-100">Boots</a>
+                            <a href="men-shoes.html?category=moccasins" class="block px-4 py-2 text-sm hover:bg-gray-100">Moccasins</a>
+                        </div>
+                    </div>
+                    <div class="nav-item relative">
+                        <a href="women-shoes.html" class="text-sm font-medium hover:text-gray-600">Women</a>
+                        <div class="dropdown-menu">
+                            <a href="women-shoes.html?category=moccasins" class="block px-4 py-2 text-sm hover:bg-gray-100">Moccasins</a>
+                            <a href="women-shoes.html?category=casual" class="block px-4 py-2 text-sm hover:bg-gray-100">Casual Shoes</a>
+                            <a href="women-shoes.html?category=sports" class="block px-4 py-2 text-sm hover:bg-gray-100">Sports Shoes</a>
+                            <a href="women-shoes.html?category=boots" class="block px-4 py-2 text-sm hover:bg-gray-100">Boots</a>
+                            <a href="women-shoes.html?category=sandals" class="block px-4 py-2 text-sm hover:bg-gray-100">Sandals</a>
+                        </div>
+                    </div>
+                    <div class="nav-item relative">
+                        <a href="kids.html" class="text-sm font-medium hover:text-gray-600">Kids</a>
+                        <div class="dropdown-menu">
+                            <a href="kids.html?category=peshawari" class="block px-4 py-2 text-sm hover:bg-gray-100">Peshawari</a>
+                            <a href="kids.html?category=sandals" class="block px-4 py-2 text-sm hover:bg-gray-100">Sandals</a>
+                            <a href="kids.html?category=school" class="block px-4 py-2 text-sm hover:bg-gray-100">School Shoes</a>
+                        </div>
+                    </div>
+                    <a href="accessories.html" class="text-sm font-medium hover:text-gray-600">Accessories</a>
+                    <a href="fragrances.html" class="text-sm font-medium hover:text-gray-600">Fragrances</a>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <!-- Breadcrumb -->
+    <div class="bg-gray-50 py-4">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <nav class="text-sm">
+                <a href="index.html" class="text-gray-600 hover:text-black">Home</a>
+                <span class="mx-2">/</span>
+                <span class="text-black">Contact Us</span>
+            </nav>
+        </div>
+    </div>
+
+    <!-- Contact Section -->
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
+        <h1 class="text-4xl font-bold mb-8 text-center">Contact Us</h1>
+        
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-12">
+            <!-- Contact Information -->
+            <div>
+                <h2 class="text-2xl font-bold mb-6">Get in Touch</h2>
+                <div class="space-y-6">
+                    <div>
+                        <h3 class="font-semibold text-lg mb-2">Customer Care</h3>
+                        <p class="text-gray-700">+92 346 0000128</p>
+                        <p class="text-gray-700"><a href="mailto:customercare@urbansole.com.pk" class="hover:text-black">customercare@urbansole.com.pk</a></p>
+                    </div>
+
+                    <div>
+                        <h3 class="font-semibold text-lg mb-2">Business Hours</h3>
+                        <p class="text-gray-700">Monday - Saturday: 9:00 AM - 9:00 PM</p>
+                        <p class="text-gray-700">Sunday: 11:00 AM - 7:00 PM</p>
+                    </div>
+
+                    <div>
+                        <h3 class="font-semibold text-lg mb-4">Store Locations</h3>
+                        <div class="space-y-4">
+                            <div class="bg-gray-50 p-4 rounded-lg">
+                                <h4 class="font-semibold mb-2">Karachi Flagship Store</h4>
+                                <p class="text-gray-700 text-sm">123 Main Street, Clifton, Karachi</p>
+                                <p class="text-gray-700 text-sm">Phone: +92 21 1234567</p>
+                            </div>
+                            <div class="bg-gray-50 p-4 rounded-lg">
+                                <h4 class="font-semibold mb-2">Lahore Store</h4>
+                                <p class="text-gray-700 text-sm">456 Mall Road, Lahore</p>
+                                <p class="text-gray-700 text-sm">Phone: +92 42 1234567</p>
+                            </div>
+                            <div class="bg-gray-50 p-4 rounded-lg">
+                                <h4 class="font-semibold mb-2">Islamabad Store</h4>
+                                <p class="text-gray-700 text-sm">789 Blue Area, Islamabad</p>
+                                <p class="text-gray-700 text-sm">Phone: +92 51 1234567</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div>
+                        <h3 class="font-semibold text-lg mb-2">Follow Us</h3>
+                        <div class="flex space-x-4">
+                            <a href="#" class="text-gray-700 hover:text-black">Facebook</a>
+                            <a href="#" class="text-gray-700 hover:text-black">Instagram</a>
+                            <a href="#" class="text-gray-700 hover:text-black">YouTube</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Contact Form -->
+            <div>
+                <h2 class="text-2xl font-bold mb-6">Send us a Message</h2>
+                <form action="#" method="get" class="space-y-6">
+                    <div>
+                        <label for="name" class="block text-sm font-medium mb-2">Name *</label>
+                        <input type="text" id="name" name="name" required class="w-full px-4 py-2 border border-gray-300 rounded focus:outline-none focus:border-black">
+                    </div>
+                    <div>
+                        <label for="email" class="block text-sm font-medium mb-2">Email *</label>
+                        <input type="email" id="email" name="email" required class="w-full px-4 py-2 border border-gray-300 rounded focus:outline-none focus:border-black">
+                    </div>
+                    <div>
+                        <label for="phone" class="block text-sm font-medium mb-2">Phone</label>
+                        <input type="tel" id="phone" name="phone" class="w-full px-4 py-2 border border-gray-300 rounded focus:outline-none focus:border-black">
+                    </div>
+                    <div>
+                        <label for="subject" class="block text-sm font-medium mb-2">Subject *</label>
+                        <input type="text" id="subject" name="subject" required class="w-full px-4 py-2 border border-gray-300 rounded focus:outline-none focus:border-black">
+                    </div>
+                    <div>
+                        <label for="message" class="block text-sm font-medium mb-2">Message *</label>
+                        <textarea id="message" name="message" rows="6" required class="w-full px-4 py-2 border border-gray-300 rounded focus:outline-none focus:border-black"></textarea>
+                    </div>
+                    <button type="submit" class="w-full bg-black text-white py-3 rounded hover:bg-gray-800 transition font-semibold">
+                        Send Message
+                    </button>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-white py-12 mt-12">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-8">
+                <div>
+                    <h3 class="font-bold text-lg mb-4">About</h3>
+                    <ul class="space-y-2 text-sm">
+                        <li><a href="about.html" class="hover:text-gray-400">About Urbansole</a></li>
+                        <li><a href="payment.html" class="hover:text-gray-400">Payment Options</a></li>
+                        <li><a href="contact.html" class="hover:text-gray-400">Store Locator</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h3 class="font-bold text-lg mb-4">Information</h3>
+                    <ul class="space-y-2 text-sm">
+                        <li><a href="return.html" class="hover:text-gray-400">Return & Exchange</a></li>
+                        <li><a href="shipping.html" class="hover:text-gray-400">Shipping Policy</a></li>
+                        <li><a href="faq.html" class="hover:text-gray-400">FAQ's</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h3 class="font-bold text-lg mb-4">Contact Us</h3>
+                    <ul class="space-y-2 text-sm">
+                        <li>+92 346 0000128</li>
+                        <li><a href="mailto:customercare@urbansole.com.pk" class="hover:text-gray-400">customercare@urbansole.com.pk</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h3 class="font-bold text-lg mb-4">Newsletter</h3>
+                    <form action="#" method="get" class="flex">
+                        <input type="email" placeholder="Your email" class="flex-1 px-4 py-2 text-black rounded-l">
+                        <button type="submit" class="bg-white text-black px-6 py-2 rounded-r hover:bg-gray-200">Submit</button>
+                    </form>
+                </div>
+            </div>
+            <div class="border-t border-gray-800 mt-8 pt-8 text-center text-sm">
+                <p>&copy; 2025 Urbansole.</p>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
+

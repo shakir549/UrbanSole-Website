@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Checkout - Urbansole</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+        .nav-item {
+            position: relative;
+        }
+        .dropdown-menu {
+            display: none;
+            position: absolute;
+            top: 100%;
+            left: 0;
+            margin-top: 0.5rem;
+            background: white;
+            box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+            border-radius: 0.375rem;
+            padding: 0.75rem 0;
+            min-width: 200px;
+            z-index: 50;
+            border: 1px solid #e5e7eb;
+        }
+        .nav-item:hover .dropdown-menu {
+            display: block;
+        }
+    </style>
+</head>
+<body class="bg-white">
+    <!-- Top Banner -->
+    <div class="bg-black text-white text-center py-2 text-sm">
+        <p>Free Shipping on All Prepaid Orders!</p>
+    </div>
+
+    <!-- Header -->
+    <header class="sticky top-0 z-50 bg-white shadow-md">
+        <div class="border-b border-gray-200">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="flex justify-between items-center py-3">
+                    <div class="flex items-center space-x-4">
+                        <span class="text-sm">PKR</span>
+                    </div>
+                    <div class="flex items-center space-x-6">
+                        <a href="track-order.html" class="text-sm hover:text-gray-600">Track Order</a>
+                        <a href="contact.html" class="text-sm hover:text-gray-600">Store Locator</a>
+                        <a href="login.html" class="text-sm hover:text-gray-600">Sign in</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between py-4">
+                <div class="flex-1"></div>
+                <div class="flex-1 flex justify-center">
+                    <a href="index.html" class="text-3xl font-bold">Urbansole</a>
+                </div>
+                <div class="flex items-center space-x-4 flex-1 justify-end">
+                    <a href="cart.html" class="text-sm hover:text-gray-600">Cart <span class="bg-black text-white px-2 py-1 rounded">2</span></a>
+                </div>
+            </div>
+            <!-- Navigation Menu Below Logo -->
+            <div class="flex justify-center pb-4 relative">
+                <nav class="hidden md:flex space-x-6">
+                    <div class="nav-item relative">
+                        <a href="men-shoes.html" class="text-sm font-medium hover:text-gray-600">Men</a>
+                        <div class="dropdown-menu">
+                            <a href="men-shoes.html?category=sports" class="block px-4 py-2 text-sm hover:bg-gray-100">Sports Shoes</a>
+                            <a href="men-shoes.html?category=formal" class="block px-4 py-2 text-sm hover:bg-gray-100">Formal Shoes</a>
+                            <a href="men-shoes.html?category=casual" class="block px-4 py-2 text-sm hover:bg-gray-100">Casual Shoes</a>
+                            <a href="men-shoes.html?category=sneakers" class="block px-4 py-2 text-sm hover:bg-gray-100">Sneakers</a>
+                            <a href="men-shoes.html?category=boots" class="block px-4 py-2 text-sm hover:bg-gray-100">Boots</a>
+                            <a href="men-shoes.html?category=moccasins" class="block px-4 py-2 text-sm hover:bg-gray-100">Moccasins</a>
+                        </div>
+                    </div>
+                    <div class="nav-item relative">
+                        <a href="women-shoes.html" class="text-sm font-medium hover:text-gray-600">Women</a>
+                        <div class="dropdown-menu">
+                            <a href="women-shoes.html?category=moccasins" class="block px-4 py-2 text-sm hover:bg-gray-100">Moccasins</a>
+                            <a href="women-shoes.html?category=casual" class="block px-4 py-2 text-sm hover:bg-gray-100">Casual Shoes</a>
+                            <a href="women-shoes.html?category=sports" class="block px-4 py-2 text-sm hover:bg-gray-100">Sports Shoes</a>
+                            <a href="women-shoes.html?category=boots" class="block px-4 py-2 text-sm hover:bg-gray-100">Boots</a>
+                            <a href="women-shoes.html?category=sandals" class="block px-4 py-2 text-sm hover:bg-gray-100">Sandals</a>
+                        </div>
+                    </div>
+                    <div class="nav-item relative">
+                        <a href="kids.html" class="text-sm font-medium hover:text-gray-600">Kids</a>
+                        <div class="dropdown-menu">
+                            <a href="kids.html?category=peshawari" class="block px-4 py-2 text-sm hover:bg-gray-100">Peshawari</a>
+                            <a href="kids.html?category=sandals" class="block px-4 py-2 text-sm hover:bg-gray-100">Sandals</a>
+                            <a href="kids.html?category=school" class="block px-4 py-2 text-sm hover:bg-gray-100">School Shoes</a>
+                        </div>
+                    </div>
+                    <a href="accessories.html" class="text-sm font-medium hover:text-gray-600">Accessories</a>
+                    <a href="fragrances.html" class="text-sm font-medium hover:text-gray-600">Fragrances</a>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <!-- Breadcrumb -->
+    <div class="bg-gray-50 py-4">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <nav class="text-sm">
+                <a href="index.html" class="text-gray-600 hover:text-black">Home</a>
+                <span class="mx-2">/</span>
+                <a href="cart.html" class="text-gray-600 hover:text-black">Cart</a>
+                <span class="mx-2">/</span>
+                <span class="text-black">Checkout</span>
+            </nav>
+        </div>
+    </div>
+
+    <!-- Checkout Section -->
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
+        <h1 class="text-4xl font-bold mb-8">Checkout</h1>
+        
+        <div class="grid grid-cols-1 lg:grid-cols-3 gap-8">
+            <!-- Checkout Form -->
+            <div class="lg:col-span-2 space-y-8">
+                <!-- Shipping Information -->
+                <div class="bg-white border border-gray-200 rounded-lg p-6">
+                    <h2 class="text-2xl font-bold mb-6">Shipping Information</h2>
+                    <form action="#" method="get" class="space-y-4">
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                            <div>
+                                <label for="first-name" class="block text-sm font-medium mb-2">First Name *</label>
+                                <input type="text" id="first-name" name="first-name" required class="w-full px-4 py-2 border border-gray-300 rounded focus:outline-none focus:border-black">
+                            </div>
+                            <div>
+                                <label for="last-name" class="block text-sm font-medium mb-2">Last Name *</label>
+                                <input type="text" id="last-name" name="last-name" required class="w-full px-4 py-2 border border-gray-300 rounded focus:outline-none focus:border-black">
+                            </div>
+                        </div>
+                        <div>
+                            <label for="email" class="block text-sm font-medium mb-2">Email Address *</label>
+                            <input type="email" id="email" name="email" required class="w-full px-4 py-2 border border-gray-300 rounded focus:outline-none focus:border-black">
+                        </div>
+                        <div>
+                            <label for="phone" class="block text-sm font-medium mb-2">Phone Number *</label>
+                            <input type="tel" id="phone" name="phone" required class="w-full px-4 py-2 border border-gray-300 rounded focus:outline-none focus:border-black">
+                        </div>
+                        <div>
+                            <label for="address" class="block text-sm font-medium mb-2">Street Address *</label>
+                            <input type="text" id="address" name="address" required class="w-full px-4 py-2 border border-gray-300 rounded focus:outline-none focus:border-black">
+                        </div>
+                        <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+                            <div>
+                                <label for="city" class="block text-sm font-medium mb-2">City *</label>
+                                <input type="text" id="city" name="city" required class="w-full px-4 py-2 border border-gray-300 rounded focus:outline-none focus:border-black">
+                            </div>
+                            <div>
+                                <label for="province" class="block text-sm font-medium mb-2">Province *</label>
+                                <select id="province" name="province" required class="w-full px-4 py-2 border border-gray-300 rounded focus:outline-none focus:border-black">
+                                    <option value="">Select Province</option>
+                                    <option value="sindh">Sindh</option>
+                                    <option value="punjab">Punjab</option>
+                                    <option value="kpk">KPK</option>
+                                    <option value="balochistan">Balochistan</option>
+                                    <option value="islamabad">Islamabad</option>
+                                </select>
+                            </div>
+                            <div>
+                                <label for="postal-code" class="block text-sm font-medium mb-2">Postal Code *</label>
+                                <input type="text" id="postal-code" name="postal-code" required class="w-full px-4 py-2 border border-gray-300 rounded focus:outline-none focus:border-black">
+                            </div>
+                        </div>
+                    </form>
+                </div>
+
+                <!-- Payment Method -->
+                <div class="bg-white border border-gray-200 rounded-lg p-6">
+                    <h2 class="text-2xl font-bold mb-6">Payment Method</h2>
+                    <div class="space-y-4">
+                        <label class="flex items-center p-4 border-2 border-gray-300 rounded cursor-pointer hover:border-black">
+                            <input type="radio" name="payment" value="cod" class="mr-4" checked>
+                            <div>
+                                <p class="font-semibold">Cash on Delivery</p>
+                                <p class="text-sm text-gray-600">Pay when you receive your order</p>
+                            </div>
+                        </label>
+                        <label class="flex items-center p-4 border-2 border-gray-300 rounded cursor-pointer hover:border-black">
+                            <input type="radio" name="payment" value="card" class="mr-4">
+                            <div>
+                                <p class="font-semibold">Credit/Debit Card</p>
+                                <p class="text-sm text-gray-600">Pay securely with your card</p>
+                            </div>
+                        </label>
+                        <label class="flex items-center p-4 border-2 border-gray-300 rounded cursor-pointer hover:border-black">
+                            <input type="radio" name="payment" value="bank" class="mr-4">
+                            <div>
+                                <p class="font-semibold">Bank Transfer</p>
+                                <p class="text-sm text-gray-600">Transfer directly to our bank account</p>
+                            </div>
+                        </label>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Order Summary -->
+            <div class="lg:col-span-1">
+                <div class="bg-gray-50 border border-gray-200 rounded-lg p-6 sticky top-24">
+                    <h2 class="text-2xl font-bold mb-6">Order Summary</h2>
+                    
+                    <!-- Order Items -->
+                    <div class="space-y-4 mb-6">
+                        <div class="flex items-center space-x-3">
+                            <img src="https://images.unsplash.com/photo-1595950653106-6c9ebd614d3a?w=80&h=80&fit=crop" alt="Product" class="w-16 h-16 object-cover rounded">
+                            <div class="flex-1">
+                                <p class="text-sm font-semibold">Men's Formal Shoes</p>
+                                <p class="text-xs text-gray-600">Size: 9 | Qty: 1</p>
+                                <p class="text-sm font-semibold">Rs.5,949</p>
+                            </div>
+                        </div>
+                        <div class="flex items-center space-x-3">
+                            <img src="https://images.unsplash.com/photo-1606107557195-0e29a4b5b4aa?w=80&h=80&fit=crop" alt="Product" class="w-16 h-16 object-cover rounded">
+                            <div class="flex-1">
+                                <p class="text-sm font-semibold">Xceed Flow</p>
+                                <p class="text-xs text-gray-600">Size: 10 | Qty: 1</p>
+                                <p class="text-sm font-semibold">Rs.9,799</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="border-t pt-4 space-y-3 mb-6">
+                        <div class="flex justify-between">
+                            <span class="text-gray-600">Subtotal</span>
+                            <span class="font-semibold">Rs.15,748</span>
+                        </div>
+                        <div class="flex justify-between">
+                            <span class="text-gray-600">Shipping</span>
+                            <span class="font-semibold text-green-600">Free</span>
+                        </div>
+                        <div class="flex justify-between">
+                            <span class="text-gray-600">Discount</span>
+                            <span class="font-semibold text-red-600">-Rs.5,750</span>
+                        </div>
+                        <div class="border-t pt-3">
+                            <div class="flex justify-between text-lg">
+                                <span class="font-bold">Total</span>
+                                <span class="font-bold">Rs.15,748</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <a href="order-confirmation.html" class="block w-full bg-black text-white text-center py-4 rounded hover:bg-gray-800 transition font-semibold mb-4">
+                        Place Order
+                    </a>
+
+                    <div class="text-sm text-gray-600 text-center space-y-1">
+                        <p>✓ Free shipping on prepaid orders</p>
+                        <p>✓ Easy returns & exchanges</p>
+                        <p>✓ Secure payment</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-white py-12 mt-12">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-8">
+                <div>
+                    <h3 class="font-bold text-lg mb-4">About</h3>
+                    <ul class="space-y-2 text-sm">
+                        <li><a href="about.html" class="hover:text-gray-400">About Urbansole</a></li>
+                        <li><a href="payment.html" class="hover:text-gray-400">Payment Options</a></li>
+                        <li><a href="contact.html" class="hover:text-gray-400">Store Locator</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h3 class="font-bold text-lg mb-4">Information</h3>
+                    <ul class="space-y-2 text-sm">
+                        <li><a href="return.html" class="hover:text-gray-400">Return & Exchange</a></li>
+                        <li><a href="shipping.html" class="hover:text-gray-400">Shipping Policy</a></li>
+                        <li><a href="faq.html" class="hover:text-gray-400">FAQ's</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h3 class="font-bold text-lg mb-4">Contact Us</h3>
+                    <ul class="space-y-2 text-sm">
+                        <li>+92 346 0000128</li>
+                        <li><a href="mailto:customercare@urbansole.com.pk" class="hover:text-gray-400">customercare@urbansole.com.pk</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h3 class="font-bold text-lg mb-4">Newsletter</h3>
+                    <form action="#" method="get" class="flex">
+                        <input type="email" placeholder="Your email" class="flex-1 px-4 py-2 text-black rounded-l">
+                        <button type="submit" class="bg-white text-black px-6 py-2 rounded-r hover:bg-gray-200">Submit</button>
+                    </form>
+                </div>
+            </div>
+            <div class="border-t border-gray-800 mt-8 pt-8 text-center text-sm">
+                <p>&copy; 2025 Urbansole.</p>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
+

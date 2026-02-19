@@ -1,0 +1,427 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Urbansole - Premium Footwear & Accessories</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+        .nav-item {
+            position: relative;
+        }
+        .dropdown-menu {
+            display: none;
+            position: absolute;
+            top: 100%;
+            left: 0;
+            margin-top: 0.5rem;
+            background: white;
+            box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+            border-radius: 0.375rem;
+            padding: 0.75rem 0;
+            min-width: 200px;
+            z-index: 50;
+            border: 1px solid #e5e7eb;
+        }
+        .nav-item:hover .dropdown-menu {
+            display: block;
+        }
+    </style>
+</head>
+<body class="bg-white">
+    <!-- Top Banner -->
+    <div class="bg-black text-white text-center py-2 text-sm">
+        <p>Free Shipping on All Prepaid Orders!</p>
+    </div>
+
+    <!-- Header -->
+    <header class="sticky top-0 z-50 bg-white shadow-md">
+        <!-- Top Header -->
+        <div class="border-b border-gray-200">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="flex justify-between items-center py-3">
+                    <div class="flex items-center space-x-4">
+                        <span class="text-sm">PKR</span>
+                        <span class="text-sm">Currency</span>
+                    </div>
+                    <div class="flex items-center space-x-6">
+                        <a href="track-order.html" class="text-sm hover:text-gray-600">Track Order</a>
+                        <a href="contact.html" class="text-sm hover:text-gray-600">Store Locator</a>
+                        <a href="login.html" class="text-sm hover:text-gray-600">Sign in</a>
+                        <a href="register.html" class="text-sm hover:text-gray-600">Create an account</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Main Header -->
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between py-4">
+                <div class="flex-1"></div>
+                <div class="flex-1 flex justify-center">
+                    <a href="index.html" class="text-3xl font-bold">Urbansole</a>
+                </div>
+                <div class="flex items-center space-x-4 flex-1 justify-end">
+                    <a href="#" class="text-sm hover:text-gray-600">Search</a>
+                    <a href="cart.html" class="text-sm hover:text-gray-600">Cart <span class="bg-black text-white px-2 py-1 rounded">0</span></a>
+                </div>
+            </div>
+            <!-- Navigation Menu Below Logo -->
+            <div class="flex justify-center pb-4 relative">
+                <nav class="hidden md:flex space-x-6">
+                    <div class="nav-item relative">
+                        <a href="men-shoes.html" class="text-sm font-medium hover:text-gray-600">Men</a>
+                        <div class="dropdown-menu absolute top-full left-0 mt-2 bg-white shadow-lg rounded-md py-3 min-w-[200px] z-50 border border-gray-200">
+                            <a href="men-shoes.html?category=sports" class="block px-4 py-2 text-sm hover:bg-gray-100">Sports Shoes</a>
+                            <a href="men-shoes.html?category=formal" class="block px-4 py-2 text-sm hover:bg-gray-100">Formal Shoes</a>
+                            <a href="men-shoes.html?category=casual" class="block px-4 py-2 text-sm hover:bg-gray-100">Casual Shoes</a>
+                            <a href="men-shoes.html?category=sneakers" class="block px-4 py-2 text-sm hover:bg-gray-100">Sneakers</a>
+                            <a href="men-shoes.html?category=boots" class="block px-4 py-2 text-sm hover:bg-gray-100">Boots</a>
+                            <a href="men-shoes.html?category=moccasins" class="block px-4 py-2 text-sm hover:bg-gray-100">Moccasins</a>
+                        </div>
+                    </div>
+                    <div class="nav-item relative">
+                        <a href="women-shoes.html" class="text-sm font-medium hover:text-gray-600">Women</a>
+                        <div class="dropdown-menu absolute top-full left-0 mt-2 bg-white shadow-lg rounded-md py-3 min-w-[200px] z-50 border border-gray-200">
+                            <a href="women-shoes.html?category=moccasins" class="block px-4 py-2 text-sm hover:bg-gray-100">Moccasins</a>
+                            <a href="women-shoes.html?category=casual" class="block px-4 py-2 text-sm hover:bg-gray-100">Casual Shoes</a>
+                            <a href="women-shoes.html?category=sports" class="block px-4 py-2 text-sm hover:bg-gray-100">Sports Shoes</a>
+                            <a href="women-shoes.html?category=boots" class="block px-4 py-2 text-sm hover:bg-gray-100">Boots</a>
+                            <a href="women-shoes.html?category=sandals" class="block px-4 py-2 text-sm hover:bg-gray-100">Sandals</a>
+                        </div>
+                    </div>
+                    <div class="nav-item relative">
+                        <a href="kids.html" class="text-sm font-medium hover:text-gray-600">Kids</a>
+                        <div class="dropdown-menu absolute top-full left-0 mt-2 bg-white shadow-lg rounded-md py-3 min-w-[200px] z-50 border border-gray-200">
+                            <a href="kids.html?category=peshawari" class="block px-4 py-2 text-sm hover:bg-gray-100">Peshawari</a>
+                            <a href="kids.html?category=sandals" class="block px-4 py-2 text-sm hover:bg-gray-100">Sandals</a>
+                            <a href="kids.html?category=school" class="block px-4 py-2 text-sm hover:bg-gray-100">School Shoes</a>
+                        </div>
+                    </div>
+                    <a href="accessories.html" class="text-sm font-medium hover:text-gray-600">Accessories</a>
+                    <a href="fragrances.html" class="text-sm font-medium hover:text-gray-600">Fragrances</a>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="relative bg-cover bg-center bg-no-repeat text-white py-40" style="background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url('https://images.unsplash.com/photo-1549298916-b41d501d3772?w=1920&h=1080&fit=crop');">
+        <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <h1 class="text-5xl md:text-6xl font-bold mb-4">Premium Footwear for Every Step</h1>
+            <p class="text-xl md:text-2xl mb-8">Discover comfort, style, and quality</p>
+            <div class="flex justify-center space-x-4">
+                <a href="men-shoes.html" class="bg-white text-black px-8 py-3 rounded hover:bg-gray-100 font-semibold transition">Shop Men</a>
+                <a href="women-shoes.html" class="bg-transparent border-2 border-white text-white px-8 py-3 rounded hover:bg-white hover:text-black font-semibold transition">Shop Women</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Limited Time Offers -->
+    <section class="py-12 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <h2 class="text-3xl font-bold mb-8 text-center">Limited Time Offers</h2>
+            <div class="bg-red-600 text-white text-center py-2 mb-6">
+                <p class="text-xl font-bold">FLAT 30% OFF</p>
+            </div>
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+                <!-- Product Card 1 -->
+                <a href="product-detail.html?id=1" class="bg-white rounded-lg shadow-md overflow-hidden hover:shadow-xl transition">
+                    <img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=400&h=400&fit=crop" alt="Men's Moccasins" class="w-full h-64 object-cover">
+                    <div class="p-4">
+                        <h3 class="font-semibold mb-2">Men's Moccasins US-LP-5353</h3>
+                        <div class="flex items-center space-x-2 mb-2">
+                            <span class="text-red-600 font-bold">Rs.6,299</span>
+                            <span class="text-gray-400 line-through">Rs.8,999</span>
+                        </div>
+                        <span class="bg-red-100 text-red-600 px-2 py-1 rounded text-xs">30% OFF</span>
+                    </div>
+                </a>
+
+                <!-- Product Card 2 -->
+                <a href="product-detail.html?id=2" class="bg-white rounded-lg shadow-md overflow-hidden hover:shadow-xl transition">
+                    <img src="https://images.unsplash.com/photo-1606107557195-0e29a4b5b4aa?w=400&h=400&fit=crop" alt="Xceed Flow" class="w-full h-64 object-cover">
+                    <div class="p-4">
+                        <h3 class="font-semibold mb-2">Xceed Flow EX-PT-5201</h3>
+                        <div class="flex items-center space-x-2 mb-2">
+                            <span class="text-red-600 font-bold">Rs.9,799</span>
+                            <span class="text-gray-400 line-through">Rs.13,999</span>
+                        </div>
+                        <span class="bg-red-100 text-red-600 px-2 py-1 rounded text-xs">30% OFF</span>
+                    </div>
+                </a>
+
+                <!-- Product Card 3 -->
+                <a href="product-detail.html?id=3" class="bg-white rounded-lg shadow-md overflow-hidden hover:shadow-xl transition">
+                    <img src="https://images.unsplash.com/photo-1605348532760-6753d2c43329?w=400&h=400&fit=crop" alt="Men's Casual Shoes" class="w-full h-64 object-cover">
+                    <div class="p-4">
+                        <h3 class="font-semibold mb-2">Men's Casual Shoes US-MD-5105</h3>
+                        <div class="flex items-center space-x-2 mb-2">
+                            <span class="text-red-600 font-bold">Rs.6,299</span>
+                            <span class="text-gray-400 line-through">Rs.8,999</span>
+                        </div>
+                        <span class="bg-red-100 text-red-600 px-2 py-1 rounded text-xs">30% OFF</span>
+                    </div>
+                </a>
+
+                <!-- Product Card 4 -->
+                <a href="product-detail.html?id=4" class="bg-white rounded-lg shadow-md overflow-hidden hover:shadow-xl transition">
+                    <img src="https://images.unsplash.com/photo-1595950653106-6c9ebd614d3a?w=400&h=400&fit=crop" alt="Men's Formal Shoes" class="w-full h-64 object-cover">
+                    <div class="p-4">
+                        <h3 class="font-semibold mb-2">Men's Formal Shoes US-BY-5305</h3>
+                        <div class="flex items-center space-x-2 mb-2">
+                            <span class="text-red-600 font-bold">Rs.5,949</span>
+                            <span class="text-gray-400 line-through">Rs.8,499</span>
+                        </div>
+                        <span class="bg-red-100 text-red-600 px-2 py-1 rounded text-xs">30% OFF</span>
+                    </div>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Popular Products -->
+    <section class="py-12">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <h2 class="text-3xl font-bold mb-8 text-center">Popular Products</h2>
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+                <!-- Product Card 1 -->
+                <a href="product-detail.html?id=5" class="bg-white rounded-lg shadow-md overflow-hidden hover:shadow-xl transition">
+                    <div class="relative">
+                        <img src="https://images.unsplash.com/photo-1549298916-b41d501d3772?w=400&h=400&fit=crop" alt="Men's Sports Shoes" class="w-full h-64 object-cover">
+                        <span class="absolute top-2 right-2 bg-green-500 text-white px-2 py-1 rounded text-xs">New</span>
+                    </div>
+                    <div class="p-4">
+                        <h3 class="font-semibold mb-2">Men's Sports Shoes US-EX-5303</h3>
+                        <p class="text-sm text-gray-600 mb-2">Lightweight Comfort, Effortless Breathability</p>
+                        <div class="flex items-center space-x-2">
+                            <span class="text-black font-bold">Rs.7,199</span>
+                        </div>
+                    </div>
+                </a>
+
+                <!-- Product Card 2 -->
+                <a href="product-detail.html?id=4" class="bg-white rounded-lg shadow-md overflow-hidden hover:shadow-xl transition">
+                    <img src="https://images.unsplash.com/photo-1595950653106-6c9ebd614d3a?w=400&h=400&fit=crop" alt="Men's Formal Shoes" class="w-full h-64 object-cover">
+                    <div class="p-4">
+                        <h3 class="font-semibold mb-2">Men's Formal Shoes US-BY-5305</h3>
+                        <p class="text-sm text-gray-600 mb-2">Effortless Style, Lasting Comfort</p>
+                        <div class="flex items-center space-x-2 mb-2">
+                            <span class="text-red-600 font-bold">Rs.5,949</span>
+                            <span class="text-gray-400 line-through">Rs.8,499</span>
+                        </div>
+                        <span class="bg-red-100 text-red-600 px-2 py-1 rounded text-xs">30% OFF</span>
+                    </div>
+                </a>
+
+                <!-- Product Card 3 -->
+                <a href="product-detail.html?id=6" class="bg-white rounded-lg shadow-md overflow-hidden hover:shadow-xl transition">
+                    <img src="https://images.unsplash.com/photo-1460353581641-37baddab0fa2?w=400&h=400&fit=crop" alt="Women's Court Shoes" class="w-full h-64 object-cover">
+                    <div class="p-4">
+                        <h3 class="font-semibold mb-2">Women's Court Shoes US-MS-5352</h3>
+                        <p class="text-sm text-gray-600 mb-2">Elegant and Comfortable</p>
+                        <div class="flex items-center space-x-2 mb-2">
+                            <span class="text-red-600 font-bold">Rs.3,639</span>
+                            <span class="text-gray-400 line-through">Rs.5,199</span>
+                        </div>
+                        <span class="bg-red-100 text-red-600 px-2 py-1 rounded text-xs">30% OFF</span>
+                    </div>
+                </a>
+
+                <!-- Product Card 4 -->
+                <a href="product-detail.html?id=7" class="bg-white rounded-lg shadow-md overflow-hidden hover:shadow-xl transition">
+                    <img src="https://images.unsplash.com/photo-1543163521-1bf539c55dd2?w=400&h=400&fit=crop" alt="Men's Boots" class="w-full h-64 object-cover">
+                    <div class="p-4">
+                        <h3 class="font-semibold mb-2">Men's Boots US-SK-5101</h3>
+                        <p class="text-sm text-gray-600 mb-2">Durable and Stylish</p>
+                        <div class="flex items-center space-x-2 mb-2">
+                            <span class="text-red-600 font-bold">Rs.8,399</span>
+                            <span class="text-gray-400 line-through">Rs.11,999</span>
+                        </div>
+                        <span class="bg-red-100 text-red-600 px-2 py-1 rounded text-xs">30% OFF</span>
+                    </div>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Shop by Category -->
+    <section class="py-12 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <h2 class="text-3xl font-bold mb-8 text-center">SHOP BY CATEGORY</h2>
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-6">
+                <a href="men-shoes.html?category=sports" class="bg-white rounded-lg shadow-md overflow-hidden hover:shadow-xl transition text-center">
+                    <img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=300&h=300&fit=crop" alt="Men Sports Shoes" class="w-full h-48 object-cover">
+                    <div class="p-4">
+                        <h3 class="font-semibold">Men Sports Shoes</h3>
+                    </div>
+                </a>
+                <a href="men-shoes.html?category=formal" class="bg-white rounded-lg shadow-md overflow-hidden hover:shadow-xl transition text-center">
+                    <img src="https://images.unsplash.com/photo-1595950653106-6c9ebd614d3a?w=300&h=300&fit=crop" alt="Men Formal Shoes" class="w-full h-48 object-cover">
+                    <div class="p-4">
+                        <h3 class="font-semibold">Men Formal Shoes</h3>
+                    </div>
+                </a>
+                <a href="men-shoes.html?category=casual" class="bg-white rounded-lg shadow-md overflow-hidden hover:shadow-xl transition text-center">
+                    <img src="https://images.unsplash.com/photo-1605348532760-6753d2c43329?w=300&h=300&fit=crop" alt="Men Moccasins" class="w-full h-48 object-cover">
+                    <div class="p-4">
+                        <h3 class="font-semibold">Men Moccasins</h3>
+                    </div>
+                </a>
+                <a href="women-shoes.html" class="bg-white rounded-lg shadow-md overflow-hidden hover:shadow-xl transition text-center">
+                    <img src="https://images.unsplash.com/photo-1460353581641-37baddab0fa2?w=300&h=300&fit=crop" alt="Women Bags" class="w-full h-48 object-cover">
+                    <div class="p-4">
+                        <h3 class="font-semibold">Women Bags</h3>
+                    </div>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Best Sellers -->
+    <section class="py-12">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <h2 class="text-3xl font-bold mb-8 text-center">BEST SELLERS</h2>
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+                <!-- Product Cards -->
+                <a href="product-detail.html?id=2" class="bg-white rounded-lg shadow-md overflow-hidden hover:shadow-xl transition">
+                    <img src="https://images.unsplash.com/photo-1606107557195-0e29a4b5b4aa?w=400&h=400&fit=crop" alt="Xceed Flow" class="w-full h-64 object-cover">
+                    <div class="p-4">
+                        <h3 class="font-semibold mb-2">Xceed Flow EX-PT-5201</h3>
+                        <div class="flex items-center space-x-2">
+                            <span class="text-red-600 font-bold">Rs.9,799</span>
+                            <span class="text-gray-400 line-through">Rs.13,999</span>
+                        </div>
+                    </div>
+                </a>
+
+                <a href="product-detail.html?id=8" class="bg-white rounded-lg shadow-md overflow-hidden hover:shadow-xl transition">
+                    <img src="https://images.unsplash.com/photo-1608231387042-66d1773070a5?w=400&h=400&fit=crop" alt="Men's Sneaker" class="w-full h-64 object-cover">
+                    <div class="p-4">
+                        <h3 class="font-semibold mb-2">Men's Sneaker US-GR-5101</h3>
+                        <div class="flex items-center space-x-2">
+                            <span class="text-red-600 font-bold">Rs.5,249</span>
+                            <span class="text-gray-400 line-through">Rs.7,499</span>
+                        </div>
+                    </div>
+                </a>
+
+                <a href="product-detail.html?id=9" class="bg-white rounded-lg shadow-md overflow-hidden hover:shadow-xl transition">
+                    <img src="https://images.unsplash.com/photo-1605348532760-6753d2c43329?w=400&h=400&fit=crop" alt="Men's Casual Shoes" class="w-full h-64 object-cover">
+                    <div class="p-4">
+                        <h3 class="font-semibold mb-2">Men's Casual Shoes US-GV-5103</h3>
+                        <div class="flex items-center space-x-2">
+                            <span class="text-red-600 font-bold">Rs.6,999</span>
+                            <span class="text-gray-400 line-through">Rs.9,999</span>
+                        </div>
+                    </div>
+                </a>
+
+                <a href="product-detail.html?id=10" class="bg-white rounded-lg shadow-md overflow-hidden hover:shadow-xl transition">
+                    <img src="https://images.unsplash.com/photo-1595950653106-6c9ebd614d3a?w=400&h=400&fit=crop" alt="Men's Formal Shoes" class="w-full h-64 object-cover">
+                    <div class="p-4">
+                        <h3 class="font-semibold mb-2">Men's Formal Shoes US-DN-5304</h3>
+                        <div class="flex items-center space-x-2">
+                            <span class="text-black font-bold">Rs.11,499</span>
+                        </div>
+                    </div>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Collections -->
+    <section class="py-12 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <h2 class="text-3xl font-bold mb-8 text-center">Beyond Winning</h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+                <a href="men-shoes.html?collection=alphagames" class="bg-white rounded-lg shadow-md overflow-hidden hover:shadow-xl transition">
+                    <img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=400&h=300&fit=crop" alt="Alphagames X Urbansole" class="w-full h-48 object-cover">
+                    <div class="p-4 text-center">
+                        <h3 class="font-semibold">Alphagames X Urbansole</h3>
+                        <p class="text-sm text-gray-600 mt-2">Shop Collection</p>
+                    </div>
+                </a>
+                <a href="men-shoes.html?collection=rizwan" class="bg-white rounded-lg shadow-md overflow-hidden hover:shadow-xl transition">
+                    <img src="https://images.unsplash.com/photo-1606107557195-0e29a4b5b4aa?w=400&h=300&fit=crop" alt="Rizwan Noor X Urbansole" class="w-full h-48 object-cover">
+                    <div class="p-4 text-center">
+                        <h3 class="font-semibold">Rizwan Noor X Urbansole</h3>
+                        <p class="text-sm text-gray-600 mt-2">Shop Collection</p>
+                    </div>
+                </a>
+                <a href="men-shoes.html?collection=karam" class="bg-white rounded-lg shadow-md overflow-hidden hover:shadow-xl transition">
+                    <img src="https://images.unsplash.com/photo-1605348532760-6753d2c43329?w=400&h=300&fit=crop" alt="Karam X Urbansole" class="w-full h-48 object-cover">
+                    <div class="p-4 text-center">
+                        <h3 class="font-semibold">Karam X Urbansole</h3>
+                        <p class="text-sm text-gray-600 mt-2">Shop Collection</p>
+                    </div>
+                </a>
+                <a href="men-shoes.html?collection=amin" class="bg-white rounded-lg shadow-md overflow-hidden hover:shadow-xl transition">
+                    <img src="https://images.unsplash.com/photo-1595950653106-6c9ebd614d3a?w=400&h=300&fit=crop" alt="Amin X Urbansole" class="w-full h-48 object-cover">
+                    <div class="p-4 text-center">
+                        <h3 class="font-semibold">Amin X Urbansole</h3>
+                        <p class="text-sm text-gray-600 mt-2">Shop Collection</p>
+                    </div>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-white py-12">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-8">
+                <div>
+                    <h3 class="font-bold text-lg mb-4">About</h3>
+                    <ul class="space-y-2 text-sm">
+                        <li><a href="about.html" class="hover:text-gray-400">About Urbansole</a></li>
+                        <li><a href="payment.html" class="hover:text-gray-400">Payment Options</a></li>
+                        <li><a href="blogs.html" class="hover:text-gray-400">Blogs</a></li>
+                        <li><a href="contact.html" class="hover:text-gray-400">Store Locator</a></li>
+                        <li><a href="track-order.html" class="hover:text-gray-400">Track Order</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h3 class="font-bold text-lg mb-4">Information</h3>
+                    <ul class="space-y-2 text-sm">
+                        <li><a href="return.html" class="hover:text-gray-400">Return & Exchange</a></li>
+                        <li><a href="shipping.html" class="hover:text-gray-400">Shipping Policy</a></li>
+                        <li><a href="claim.html" class="hover:text-gray-400">Claim Policy</a></li>
+                        <li><a href="cancellation.html" class="hover:text-gray-400">Cancellation Policy</a></li>
+                        <li><a href="privacy.html" class="hover:text-gray-400">Privacy Policy</a></li>
+                        <li><a href="faq.html" class="hover:text-gray-400">FAQ's</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h3 class="font-bold text-lg mb-4">Contact Us</h3>
+                    <ul class="space-y-2 text-sm">
+                        <li>+92 346 0000128</li>
+                        <li><a href="mailto:customercare@urbansole.com.pk" class="hover:text-gray-400">customercare@urbansole.com.pk</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h3 class="font-bold text-lg mb-4">Newsletter Sign Up</h3>
+                    <p class="text-sm mb-4">Sign up for new arrivals, offers, and more!</p>
+                    <form action="#" method="get" class="flex">
+                        <input type="email" placeholder="Your email" class="flex-1 px-4 py-2 text-black rounded-l">
+                        <button type="submit" class="bg-white text-black px-6 py-2 rounded-r hover:bg-gray-200">Submit</button>
+                    </form>
+                    <div class="flex space-x-4 mt-4">
+                        <a href="#" class="hover:text-gray-400">Facebook</a>
+                        <a href="#" class="hover:text-gray-400">Instagram</a>
+                        <a href="#" class="hover:text-gray-400">YouTube</a>
+                    </div>
+                </div>
+            </div>
+            <div class="border-t border-gray-800 mt-8 pt-8 text-center text-sm">
+                <p>&copy; 2025 Urbansole.</p>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
+
